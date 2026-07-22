@@ -14,8 +14,9 @@ IF YOU ARE NOT USING THE LORERIM MODPACK DELETE LINE 188 TO 224
 
 IF NOT USING MODORGANIZER AT ALL DELETE LINE 151 TO 224
 
+---------------------------------------------------------------
 
-how to change the keybinds step1:
+how to change the keybinds:
 
 at line 70 delete the actual keybinds then paste:
 
@@ -29,5 +30,6 @@ then replace YOURKEYNAME by the key you want to press and THEKEYNAMETOEMULATE by
 
 then just copy the keys you made and paste them in the two folowing functions:
 <img width="871" height="1224" alt="Step 2" src="https://github.com/user-attachments/assets/5030fa51-4911-4102-bccc-09d6b695b54d" />
+dont forget to change OFF by On in the first fonction at the end of each line !
 
 ENJOY!
