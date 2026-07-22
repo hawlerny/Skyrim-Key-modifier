@@ -11,6 +11,7 @@ place the script in the mods folder where modorganizer is:
 
 
 IF YOU ARE NOT USING THE LORERIM MODPACK DELETE LINE 188 TO 224
+
 IF NOT USING MODORGANIZER AT ALL DELETE LINE 151 TO 224
 
 
