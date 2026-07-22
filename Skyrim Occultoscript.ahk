@@ -150,7 +150,8 @@ Sleep 1000
 
 ; ------------ Mod Organizer launch ------------ v2
 ; check mod organizer path and if its already open then open it or ask user what to do
-; Assumes script is in the Mods folder, change the path just below if you want
+; IF YOU DONT USE MOD ORGANIZER DELETE THIS WHOLE SECTION
+; Assumes script and modorganizer is in the Mods folder, change the path just below if you want
 ModOrg := A_ScriptDir "\ModOrganizer.exe"
 Loop
 {
@@ -160,7 +161,7 @@ Loop
         {
             Run ModOrg
             ;wait for modmanager to open correctlly
-            Sleep 5000
+            Sleep 6000
         }
         break
     }
@@ -182,9 +183,10 @@ Loop
                 break
 }
 
-Sleep 1500
+Sleep 2000
 
 ; ---------- Launch skyrim ---------
+; DELETE OR CHANGE THE SHORTCUT IF NOT USING LORERIM MODPACK
 ; stillAssumes script is in the Mods folder
 loop
 {
