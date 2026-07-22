@@ -33,3 +33,5 @@ then just copy the keys you made and paste them in the two folowing functions:
 dont forget to change OFF by On in the first fonction at the end of each line !
 
 ENJOY!
+
+ps: no licence no nothing, do whatever you want, maybe just try to reach out to show me what you did if its interesting (:
