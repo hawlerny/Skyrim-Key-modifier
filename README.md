@@ -1,2 +1,33 @@
 # Skyrim-Key-modifier
-A skyrim AutoHotkey script that lets u change your keybinds as you please
+
+A skyrim AutoHotkey script that lets u change your keybinds as you please. it deactivates itself dynamically when your not focusing the game
+
+its very simple, the script is commented so just read them if you want to know how it works but here is the explanation still.
+
+
+
+place the script in the mods folder:
+
+<img width="657" height="998" alt="path" src="https://github.com/user-attachments/assets/bf15b854-2569-46e3-88a2-24cde411711f" />
+
+
+
+
+
+
+
+
+how to change the keybinds step1:
+
+at line 70 delete the actual keybinds then paste:
+
+Hotkey("*YOURKEYNAME", (*) => Send("{Blind}{THEKEYNAMETOEMULATE down}"), "OFF")
+Hotkey("*YOURKEYNAME Up", (*) => Send("{Blind}{THEKEYNAMETOEMULATE Up}"), "OFF")
+
+and replace YOURKEYNAME by the key you want to press and THEKEYNAMETOEMULATE by the key you want the game to think you pressed.
+
+<img width="1164" height="889" alt="step 1" src="https://github.com/user-attachments/assets/43f7f820-3e08-4fda-a5f7-8be767b0c078" />
+
+then just copy the keys you made and paste them in the two folowing functions:
+
+<img width="871" height="1224" alt="Step 2" src="https://github.com/user-attachments/assets/5030fa51-4911-4102-bccc-09d6b695b54d" />
